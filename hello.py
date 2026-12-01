@@ -1,3 +1,3 @@
-# My first hello world python project
+# My first hello world python project.
 
 print("Hello World")
